@@ -35,8 +35,8 @@ public class HandlebrowserWindows {
 		for (String str : windowsId) {
 			String str1 = driver.switchTo().window(str).getTitle();
 			if (str1.equals("OrangeHRM")) {
-				System.out.println(driver.getCurrentUrl());
-
+				System.out.println("Current Url:" + driver.getCurrentUrl());
+				driver.quit();
 			}
 
 		}

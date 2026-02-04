@@ -3,6 +3,20 @@
   "configurations": [
     {
         "type": "java",
+        "name": "HandlebrowserWindows",
+        "request": "launch",
+        "mainClass": "ui.HandlebrowserWindows",
+        "projectName": "selenium-java-practice"
+    },
+    {
+        "type": "java",
+        "name": "ClosingSpecificBrowserWindow",
+        "request": "launch",
+        "mainClass": "ui.ClosingSpecificBrowserWindow",
+        "projectName": "selenium-java-practice"
+    },
+    {
+        "type": "java",
         "name": "AlertsHandeling",
         "request": "launch",
         "mainClass": "ui.AlertsHandeling",
